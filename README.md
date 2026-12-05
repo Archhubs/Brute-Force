@@ -5,6 +5,11 @@ Representação de como é feito o ataque de brute force com Kali e a ferramenta
 ## 👾 Começo
 Para iniciar deve-se verificar se o alvo esta ativo, o comando para isso será o `ping`.
 > O `ping` junto com o parâmetro `-c` mandará pacotes específicos para o alvo, veja a imagem abaixo.
+       <img width="514" height="152" alt="Capturar1" src="https://github.com/user-attachments/assets/99736760-18a8-4918-bc47-e514e4868084" />   \
+Os pacotes mandados foram recebidos, isso diz que o alvo esta conectado.
 
-
+ A etapa seguinte será a verificação de serviços, para ver se tem algum serviço em aberto. A ferramenta para isso sera o `Nmap`.
+ >[!note]
+ O `Nmap` é uma ferramenta que faz varredura e enumeração de serviços(portas). Usaremos para fazer uma varredura, para encontra portas abertas.
+ 
 

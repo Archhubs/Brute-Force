@@ -23,6 +23,6 @@ O Veja como ficou o resultado abaixo.
 
 Você pode entra diretamente para testar, você ira digitar `ftp [ip address]`. Veja abaixo.
 
-<img width="236" height="82" alt="Capturar intp" src="https://github.com/user-attachments/assets/e6941491-78b9-4d82-bf7d-62726cdcb0a1" />
+<img width="277" height="147" alt="foty" src="https://github.com/user-attachments/assets/502c8c36-2493-4b06-b97b-a8b9e894a7e1" />
 
-É necessário o nome de usuário e a senha, mas não temos essas credenciais e agora?, agora entra a próxima etapa, testar nomes e senhas comuns e testar com a ferramenta <ins>medusa</ins>.
+É necessário o nome de usuário e a senha, mas não temos essas credenciais e agora?, agora entra a próxima etapa, testar nomes e senhas comuns e testar com a ferramenta <ins>medusa</ins> com um ataque de brute force.

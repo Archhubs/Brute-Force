@@ -12,6 +12,8 @@ Os pacotes mandados foram recebidos, isso diz que o alvo esta conectado.
  >[!note]
  O `Nmap` é uma ferramenta que faz varredura e enumeração de serviços(portas). Usaremos o Nmap com alguns parâmetros o `-sV` para verificar a versão dos serviços e o `-p` para mostra quais portas queremos verificar. Veja como ficou abaixo.
 
+<img width="388" height="27" alt="Capturarco" src="https://github.com/user-attachments/assets/f4736ad0-0db5-4b26-bb83-0dd89943edee" />
 
+O Veja como ficou o resultado abaixo.
 
 

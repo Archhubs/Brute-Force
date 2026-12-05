@@ -10,8 +10,8 @@ Os pacotes mandados foram recebidos, isso diz que o alvo esta conectado.
 
  A etapa seguinte será a verificação de serviços, para ver se tem algum serviço em aberto. A ferramenta para isso sera o `Nmap`.
  >[!note]
- O `Nmap` é uma ferramenta que faz varredura e enumeração de serviços(portas). Usaremos para fazer uma varredura, para encontra portas abertas, veja a imagem a seguir.
+ O `Nmap` é uma ferramenta que faz varredura e enumeração de serviços(portas). Usaremos o Nmap com alguns parâmetros o `-sV` para verificar a versão dos serviços e o `-p` para mostra quais portas queremos verificar. Veja como ficou abaixo.
 
 
- 
+
 

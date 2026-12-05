@@ -21,4 +21,8 @@ O Veja como ficou o resultado abaixo.
 
 É visto que os serviços estão aberto e que as versões deles estão desatualizados isto é perigoso.
 
-Você pode entra diretamente para testar, você ira digitar `ftp [ip address]`.
+Você pode entra diretamente para testar, você ira digitar `ftp [ip address]`. Veja abaixo.
+
+<img width="236" height="82" alt="Capturar intp" src="https://github.com/user-attachments/assets/e6941491-78b9-4d82-bf7d-62726cdcb0a1" />
+
+É necessário o nome de usuário e a senha, mas não temos essas credenciais e agora?, agora entra a próxima etapa, testar nomes e senhas comuns e testar com a ferramenta <ins>medusa</ins>.

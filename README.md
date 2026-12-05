@@ -17,3 +17,8 @@ Os pacotes mandados foram recebidos, isso diz que o alvo esta conectado.
 O Veja como ficou o resultado abaixo.
 
 
+<img width="653" height="280" alt="Capturar2" src="https://github.com/user-attachments/assets/7bef7d75-14c6-4459-bc62-02e0be6a6888" />
+
+É visto que os serviços estão aberto e que as versões deles estão desatualizados isto é perigoso.
+
+Você pode entra diretamente para testar, você ira digitar `ftp [ip address]`.

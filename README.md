@@ -42,5 +42,7 @@ Com a wordlist criada vamos agora fazer o ataque de força bruta com medusa.
 >[!note]
 A ferramenta medusa ela é responsável por fazer ataques de força bruta, o ataque de força bruta consiste em múltiplas autenticações para verificar qual credencial é a correta.
 
- Usaremos alguns parâmetros, o `-h` para indicar o alvo, `-U` a lista de usuarios, o `-P` e a lista de senhas, `-M` o serviço a ser testado e o `-t` para indicar quantas tentativas deve fazer. Fica assim `medusa -h 192.168.56.101 -U usuario.txt -P senhas.txt -M ftp -t 4`.
+ Usaremos alguns parâmetros, o `-h` para indicar o alvo, `-U` a lista de usuarios, o `-P` e a lista de senhas, `-M` o serviço a ser testado e o `-t` indica quantas tentativas deve fazer. Fica assim `medusa -h 192.168.56.101 -U usuario.txt -P senhas.txt -M ftp -t 4`.
+
+ 
     

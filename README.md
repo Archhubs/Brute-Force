@@ -58,6 +58,6 @@ Ficando assim:
 
    ⚠️ **Agora iremos ver como funciona uma ataque de força bruta em formulários web**
    
- - Usaremos um site que já é vulnerável para esses testes, o `DVWA`
+ - Usaremos um site que já é vulnerável para esses testes, o `DVWA`, para acessar digite [`http://ip host/dvwa/login.php`]. </br> Veja abaixo:
  
     

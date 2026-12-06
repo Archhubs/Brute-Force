@@ -42,7 +42,11 @@ Com a wordlist criada vamos agora fazer o ataque de força bruta com medusa.
 >[!note]
 A ferramenta medusa ela é responsável por fazer ataques de força bruta, o ataque de força bruta consiste em múltiplas autenticações para verificar qual credencial é a correta.
 
- Usaremos alguns parâmetros, o `-h` para indicar o alvo, `-U` a lista de usuarios, o `-P` e a lista de senhas, `-M` o serviço a ser testado e o `-t` indica quantas tentativas deve fazer. Fica assim `medusa -h 192.168.56.101 -U usuario.txt -P senhas.txt -M ftp -t 4`.
+ Usaremos alguns parâmetros, o `-h` para indicar o alvo, `-U` a lista de usuarios, o `-P` e a lista de senhas, `-M` o serviço a ser testado e o `-t` indica quantas tentativas deve fazer. Fica assim `medusa -h 192.168.56.101 -U usuario.txt -P senhas.txt -M ftp -t 6`.
 
- 
+ <img width="1262" height="320" alt="resultmedusa" src="https://github.com/user-attachments/assets/a01d2fe8-84e1-4aed-bb56-a1f0a8c4bde2" />
+
+ 🎉 conseguimos, achamos a senha para o acesso, agora é só testar ela, basta usar `ftp` mais o host alvo/endereço de ip --> `ftp 192.168.56.101`. 
+
+ Resulta fica assim:
     

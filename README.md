@@ -54,7 +54,7 @@ Ficando assim:
 
 
  # 👽 Meio
-   ### Ataque de brute force em formulários web.
+   ### Ataque de brute force em serviço HTTP/formulários web
 
    ⚠️ **Agora iremos ver como funciona uma ataque de força bruta em formulários web**
    
@@ -64,6 +64,12 @@ Ficando assim:
 Temos que acessar, mas não temos credenciais, iremos usar a wordlist que criamos, acrescentando mais no file de senhas, ficando[`echo -e 'password\nadmin\nmsfadmin\nqwerty\n123456' > passwd.txt`].
 
 Passaremos agora para ferramenta medusa. Mudaremos pouca coisa, [`medusa -h [host/ip] -U [file user] -P [file password] -M [serviço a ser usado] -m PAGE: '/dvwa/login.php' -m FORM: 'username=^USER^&password=^PASS^&Login=Login' -m 'Fail=Login failed' -t 6`]. Se tiver tudo certo, mostrara a conta certa.
+
+>[!important]
+Dara varias contas encontradas, então para verificar se deu certo veja se tem uma conta com o usuário `admin` e a senha `password`.
+
+
+# 👻 Fim
 
 
  

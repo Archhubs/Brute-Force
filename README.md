@@ -61,6 +61,8 @@ Ficando assim:
  - Usaremos um site que já é vulnerável para esses testes, o `DVWA`, para acessar digite [`http://ip host/dvwa/login.php`]. Veja abaixo: <img width="553" height="363" alt="dvwa" src="https://github.com/user-attachments/assets/5c7c3d99-32ca-4be3-9217-2b2801b15075" />
 
 ### vamos praticar
-Temos que acessar, mas não temos credenciais, iremos usar a wordlist que criamos botando mais informações nela. Veja:
+Temos que acessar, mas não temos credenciais, iremos usar a wordlist que criamos, acrescentando mais no file de senhas, ficando[`echo -e 'password\nadmin\nmsfadmin\nqwerty\n123456' > passwd.txt`].
+
+Passaremos agora para ferramenta medusa.
  
     

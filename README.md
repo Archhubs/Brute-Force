@@ -25,4 +25,4 @@ Você pode entra diretamente para testar, você ira digitar `ftp [ip address]`. 
 
 <img width="277" height="147" alt="foty" src="https://github.com/user-attachments/assets/502c8c36-2493-4b06-b97b-a8b9e894a7e1" />
 
-É necessário o nome de usuário e a senha, mas não temos essas credenciais e agora?, agora entra a próxima etapa, testar nomes e senhas comuns e testar com a ferramenta <ins>medusa</ins> com um ataque de brute force.
+É necessário o nome de usuário e a senha, mas não temos essas credenciais e agora?, agora entra a próxima etapa, testar nomes e senhas comuns com a ferramenta <ins>medusa</ins> em um ataque de brute force.

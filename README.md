@@ -58,6 +58,9 @@ Ficando assim:
 
    ⚠️ **Agora iremos ver como funciona uma ataque de força bruta em formulários web**
    
- - Usaremos um site que já é vulnerável para esses testes, o `DVWA`, para acessar digite [`http://ip host/dvwa/login.php`]. </br> Veja abaixo:
+ - Usaremos um site que já é vulnerável para esses testes, o `DVWA`, para acessar digite [`http://ip host/dvwa/login.php`]. Veja abaixo: <img width="553" height="363" alt="dvwa" src="https://github.com/user-attachments/assets/5c7c3d99-32ca-4be3-9217-2b2801b15075" />
+
+### vamos praticar
+Temos que acessar, mas não temos as credenciais, iremos pegar senhas e nomes comuns, criar um file com eles e usar a ferramenta medusa.
  
     

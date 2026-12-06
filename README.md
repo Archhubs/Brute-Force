@@ -3,6 +3,9 @@ Representação de como é feito o ataque de brute force com Kali e a ferramenta
  ⚠️ **Tudo que será demonstrado aqui foi feito em local controlado.**
 
 ## 👾 Começo
+  ### Ataque de Força Bruta em serviço FTP.
+   
+
 Para iniciar deve-se verificar se o alvo esta ativo, o comando para isso será o `ping`.
 > O `ping` junto com o parâmetro `-c` mandará pacotes específicos para o alvo, veja a imagem abaixo.
        <img width="514" height="152" alt="Capturar1" src="https://github.com/user-attachments/assets/99736760-18a8-4918-bc47-e514e4868084" />   \
@@ -26,3 +29,14 @@ Você pode entra diretamente para testar, você ira digitar `ftp [ip address]`. 
 <img width="277" height="147" alt="foty" src="https://github.com/user-attachments/assets/502c8c36-2493-4b06-b97b-a8b9e894a7e1" />
 
 É necessário o nome de usuário e a senha, mas não temos essas credenciais e agora?, agora entra a próxima etapa, testar nomes e senhas comuns com a ferramenta <ins>medusa</ins> em um ataque de brute force.
+
+Iniciaremos criando uma wordlist de senhas e nomes, usaremos o comando `echo` mais o parametro `-e` passando depois pra um arquivo `.txt`.  </br> 
+
+Ficando assim: 
+| Comando | 
+|----------|
+|`echo -e  'user\nmsfadmin\nadmin\nroot' > usuario.txt`|
+|`echo -e '123456\nadmin\nmasfadmin\nWelcome123' > senhas.txt`|
+
+Com a wordlist criada vamos agora fazer o ataque de força bruta com medusa.
+    

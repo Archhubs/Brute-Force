@@ -47,6 +47,8 @@ A ferramenta medusa ela é responsável por fazer ataques de força bruta, o ata
  <img width="1262" height="320" alt="resultmedusa" src="https://github.com/user-attachments/assets/a01d2fe8-84e1-4aed-bb56-a1f0a8c4bde2" />
 
  🎉 conseguimos, achamos a senha para o acesso, agora é só testar ela, basta usar `ftp` mais o host alvo/endereço de ip: `ftp 192.168.56.101`. 
+
+ 
 Ficando assim:
  <img width="344" height="164" alt="entering in server" src="https://github.com/user-attachments/assets/f20e20a3-6b0e-4847-a1f0-14a5c0f0859e" />
     

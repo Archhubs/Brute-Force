@@ -51,4 +51,13 @@ A ferramenta medusa ela é responsável por fazer ataques de força bruta, o ata
  
 Ficando assim:
  <img width="344" height="164" alt="entering in server" src="https://github.com/user-attachments/assets/f20e20a3-6b0e-4847-a1f0-14a5c0f0859e" />
+
+
+ # 👽 Meio
+   ### Ataque de brute force em formulários web.
+
+   ⚠️ **Agora iremos ver como funciona uma ataque de força bruta em formulários web**
+   
+ - Usaremos um site que já é vulnerável para esses testes, o `DVWA`
+ 
     

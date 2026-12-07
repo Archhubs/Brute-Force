@@ -1,5 +1,5 @@
 # Kali linux e Medusa| Brute Force
- Aqui sera mostrado como é feito o ataque de brute force com Kali e a ferramenta medusa em diferentes protocolos como: FTP, HTTP e SMB.  \ 
+ Aqui sera mostrado como é feito o ataque de brute force com Kali e a ferramenta medusa em diferentes protocolos como: FTP, HTTP e SMB. 
  >[!note]
   **Ataques de força bruta** consiste em tentativas de login até encontrar as credenciais correta para o acesso ao alvo, em muitos casos os atacantes utilizam credencias vazadas.
 

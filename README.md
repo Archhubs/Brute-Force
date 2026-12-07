@@ -100,6 +100,31 @@ Agora é só executar que mostrará o resultado.
 
 🎉 E vualá encontramos um acesso, agora é só testar usando `smbclient`. Veja:
 
-<img width="745" height="308" alt="into in zone" src="https://github.com/user-attachments/assets/735da062-681a-4aef-b09e-2e7baf54e630" />
- 
-    
+<img width="745" height="308" alt="into in zone" src="https://github.com/user-attachments/assets/735da062-681a-4aef-b09e-2e7baf54e630" /> 
+
+# ♟ Finalização
+
+ Vimos como funciona ataque de força bruta em vários serviços e setores, aprendemos que uma mau configuração pode sacrificar um servidor ou uma empresa, mas não se preocupe há maneiras de mitigar esses erros e irei descrever alguns.
+ | Formas de mitigação | Dica |
+ | ------ | ------|
+ | 1. Usar senhas fortes e longas | Troque á cada 1 a 2 anos a senha, em caso de vazamento troque rápido |
+ | 2. Usar MFA, autenticação de multifator| Use em qualquer aplicação para ter mais segurança |
+ | 3. Faça auditorias regulares | Use á ferramenta medusa para testar se a aplicação esta vulneravel |
+ | 4. Configure bloqueio de ip | Bem útil para as aplicações quando há tentativas anômalas de login | 
+ | 5. Segmentação da rede | Ajuda a não deixar serviços expostos |
+ | 6. Conscientize | Se aprofunde mais em como se comporta virtualmente |
+ E é isso são bem simples as maneiras de mitigação, mas são sempre ignoradas pela maioria das pessoas.
+
+ # 📚 Recursos utilizados
+* [Metasploitable](https://sourceforge.net/projects/metasploitable/)
+* Maquinas virtuais, uma com Kali outra com Metasploitable.
+* Http://dvwa/login.php
+* [Kali linux](https://www.kali.org/)
+
+* **COMANDOS/Ferramentas Linux Usados**
+  - Ping
+  - Nmap
+  - Medusa  
+  - Enum4linux
+  - Less
+  - Echo

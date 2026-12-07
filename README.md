@@ -85,7 +85,10 @@ Dara varias contas encontradas, então para verificar se deu certo veja se tem u
 
 <img width="224" height="534" alt="result usernames" src="https://github.com/user-attachments/assets/86a130ab-f055-4105-b968-0422169621b2" />
 
-Agora criaremos uma wordlist nova com certos nomes comuns veja: 
+Agora criaremos uma wordlist nova com certos nomes e senhas comuns veja: <img width="431" height="19" alt="nw wrdl" src="https://github.com/user-attachments/assets/e5ff8b1b-f20f-4472-9a6c-1902f81a18fa" />
+
+<img width="569" height="22" alt="spray senhas" src="https://github.com/user-attachments/assets/6b3956d9-d4ca-4bd5-b96f-5e0464acfbff" />
+
 
 
  

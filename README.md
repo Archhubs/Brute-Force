@@ -80,7 +80,10 @@ Dara varias contas encontradas, então para verificar se deu certo veja se tem u
 
 **Hora da prática**
 
-Vamos fazer uma enumeração das portas
+* Vamos fazer uma enumeração para ver os usuários presentes, usaremos o comando `enum4linux` com o parametro `-a` o `ip/host` e passaremos para um `.txt`. Ficando: `enum4linux -a 192.168.56.101 | tee enum4_output.txt`.
+* Para ler o arquivo utilize o comando `less` e o nome dele. [`less enum4_output.txt`], mostrará varias informações dentre ela uma lista de usuário é ela que queremos.
+
+
 
 
  

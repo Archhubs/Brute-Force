@@ -133,5 +133,5 @@ Agora é só executar que mostrará o resultado.
  | - Nmap | `-sV` e `-p` |
  | - Medusa  | `-h`, `-U`, `-P`, `-M`, `-m`, `-T` e `-t` |
  | - Enum4linux | `-a` |
- | - Less | Lê arquivos `.txt` |
+ | - Less | Lê arquivos |
  | - Echo | `-e`|

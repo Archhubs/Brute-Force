@@ -3,7 +3,8 @@
  >[!note]
   **Ataques de força bruta** consiste em tentativas de login até encontrar as credenciais correta para o acesso ao alvo, em muitos casos os atacantes utilizam credencias vazadas.
 
- ⚠️ **Tudo que será demonstrado aqui foi feito em local controlado.**
+>[!warning]
+  **Tudo que será demonstrado aqui foi feito em local controlado.**
 
 ## 👾 Começo
  **Ataque de Força Bruta em serviço FTP.**
@@ -115,7 +116,8 @@ Agora é só executar que mostrará o resultado.
  | 3. Faça auditorias regulares | Use á ferramenta medusa para testar se a aplicação esta vulneravel |
  | 4. Configure bloqueio de ip | Bem útil para as aplicações quando há tentativas anômalas de login | 
  | 5. Segmentação da rede | Ajuda a não deixar serviços expostos |
- | 6. Conscientize | Se aprofunde mais em como se comporta virtualmente |
+ | 6. Conscientize | Se aprofunde mais em como se comportar virtualmente |
+ 
  E é isso são bem simples as maneiras de mitigação, mas são sempre ignoradas pela maioria das pessoas.
 
  # 📚 Recursos utilizados
@@ -124,10 +126,12 @@ Agora é só executar que mostrará o resultado.
 * Http://dvwa/login.php
 * [Kali linux](https://www.kali.org/)
 
-* **COMANDOS/Ferramentas Linux Usados**
-  - Ping
-  - Nmap
-  - Medusa  
-  - Enum4linux
-  - Less
-  - Echo
+ # 🖥 Comandos/Ferramentas Linux Usados
+ | comandos/ferramentas | parâmetros | 
+ | ---- | ---- | 
+ | - Ping  | `-c` |
+ | - Nmap | `-sV` e `-p` |
+ | - Medusa  | `-h`, `-U`, `-P`, `-M`, `-m`, `-T` e `-t` |
+ | - Enum4linux | `-a` |
+ | - Less | Lê arquivos `.txt` |
+ | - Echo | `-e`|

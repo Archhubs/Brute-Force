@@ -83,7 +83,9 @@ Dara varias contas encontradas, então para verificar se deu certo veja se tem u
 * Vamos fazer uma enumeração para ver os usuários presentes, usaremos o comando `enum4linux` com o parametro `-a` o `ip/host` e passaremos para um `.txt`. Ficando: `enum4linux -a 192.168.56.101 | tee enum4_output.txt`.
 * Para ler o arquivo utilize o comando `less` e o nome dele. [`less enum4_output.txt`], mostrará varias informações dentre ela uma lista de usuário é ela que queremos.
 
+<img width="224" height="534" alt="result usernames" src="https://github.com/user-attachments/assets/86a130ab-f055-4105-b968-0422169621b2" />
 
+Agora criaremos uma wordlist nova com certos nomes comuns veja: 
 
 
  

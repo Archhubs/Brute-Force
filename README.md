@@ -3,7 +3,7 @@ Representação de como é feito o ataque de brute force com Kali e a ferramenta
  ⚠️ **Tudo que será demonstrado aqui foi feito em local controlado.**
 
 ## 👾 Começo
-  ### Ataque de Força Bruta em serviço FTP.
+ **Ataque de Força Bruta em serviço FTP.**
    
 
 Para iniciar deve-se verificar se o alvo esta ativo, o comando para isso será o `ping`.
@@ -72,7 +72,14 @@ Dara varias contas encontradas, então para verificar se deu certo veja se tem u
 
 
 # 👻 Fim
- **Ataque de força bruta em serviço SMB**
+ **Ataque em serviço SMB**
+
+ Neste tópico iremos fazer uma enumeração e um ataque de password spraying no serviço SMB. 
+ >[!note]
+ SMB(Server Message Block) é um protocolo que compartilha dados, autentica usuários e faz a comunicação de maquinas Windows e Linux via samba. </br> Password Spraying é uma técnica de ataque furtivo a senhas, consiste em pegar uma única senha e testar a vários usuarios.
+
+**Hora da prática**
+
 
 
  

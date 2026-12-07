@@ -92,7 +92,8 @@ Agora criaremos uma wordlist nova com certos nomes e senhas comuns veja: <img wi
 Com tudo pronto vamos para o ataque, usaremos a ferramenta medusa modificando pouca coisa nela.
 [`medusa -h [ip/host] -U [file users] -P [file passwords] -M [service] -t [threads simultaneas] -T[hosts simultaneos]`. Resultado:
 
-<img width="676" height="25" alt="attk smb" src="https://github.com/user-attachments/assets/f784bd08-dea8-4386-9022-7e8ee26f16b9" />
+<img width="676" height="25" alt="attk smb" src="https://github.com/user-attachments/assets/f784bd08-dea8-4386-9022-7e8ee26f16b9" /> 
+
 Agora é só executar que mostrará o resultado.
 
 <img width="823" height="475" alt="capture" src="https://github.com/user-attachments/assets/85acb866-d882-4d1c-a146-8da6e8325bda" /> 

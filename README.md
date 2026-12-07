@@ -80,6 +80,7 @@ Dara varias contas encontradas, então para verificar se deu certo veja se tem u
 
 **Hora da prática**
 
+Vamos fazer uma enumeração das portas
 
 
  

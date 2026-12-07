@@ -89,7 +89,16 @@ Agora criaremos uma wordlist nova com certos nomes e senhas comuns veja: <img wi
 
 <img width="569" height="22" alt="spray senhas" src="https://github.com/user-attachments/assets/6b3956d9-d4ca-4bd5-b96f-5e0464acfbff" />
 
+Com tudo pronto vamos para o ataque, usaremos a ferramenta medusa modificando pouca coisa nela.
+[`medusa -h [ip/host] -U [file users] -P [file passwords] -M [service] -t [threads simultaneas] -T[hosts simultaneos]`. Resultado:
 
+<img width="676" height="25" alt="attk smb" src="https://github.com/user-attachments/assets/f784bd08-dea8-4386-9022-7e8ee26f16b9" />
+Agora é só executar que mostrará o resultado.
 
+<img width="823" height="475" alt="capture" src="https://github.com/user-attachments/assets/85acb866-d882-4d1c-a146-8da6e8325bda" /> 
+
+🎉 E vualá encontramos um acesso, agora é só testar usando `smbclient`. Veja:
+
+<img width="745" height="308" alt="into in zone" src="https://github.com/user-attachments/assets/735da062-681a-4aef-b09e-2e7baf54e630" />
  
     

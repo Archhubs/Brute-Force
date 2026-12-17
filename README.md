@@ -135,3 +135,6 @@ Agora é só executar que mostrará o resultado.
  | - Enum4linux | `-a` |
  | - Less | Lê arquivos |
  | - Echo | `-e`|
+
+# 📈 Créditos
+* Plataforma de aprendizagem [DIO](www.dio.me)
